@@ -344,6 +344,7 @@ export const projects: Project[] = [
         layout: 'phones',
         items: [
           { src: img('mandopc-home-aero.webp'), title: b('Tema Frutiger Aero', 'Frutiger Aero theme') },
+          { src: img('mandopc-pcs.webp'), title: b('Selector de PC', 'PC switcher') },
           { src: img('mandopc-radial.webp'), title: b('Menú radial', 'Radial menu') },
           { src: img('mandopc-screen.webp'), title: b('Modo cine', 'Cinema mode') },
           { src: img('mandopc-dial.webp'), title: b('Dial de ventanas', 'Window dial') },
@@ -358,7 +359,8 @@ export const projects: Project[] = [
           b('Dial de ventanas: toque = Alt+Tab; mantener y deslizar = carrusel con los iconos reales de las apps.', 'Window dial: tap = Alt+Tab; hold and slide = carousel with the apps’ real icons.'),
           b('Tarjeta de la app activa con botones inteligentes para navegador, vídeo, música, PowerPoint…', 'Active-app card with smart buttons for browser, video, music, PowerPoint…'),
           b('Vista de pantalla ("modo cine") con clic directo, lupa y zoom.', 'Screen view ("cinema mode") with direct click, magnifier and zoom.'),
-          b('Doble toque y arrastrar como en el touchpad de un portátil, también en la vista de pantalla (v1.4).', 'Double tap and drag like a laptop touchpad, in screen view too (v1.4).'),
+          b('Varios PCs con un solo móvil: se cambia de uno a otro desde un menú.', 'Several PCs from one phone: switch between them from a menu.'),
+          b('Doble toque y arrastrar como en el touchpad de un portátil, también en la vista de pantalla.', 'Double tap and drag like a laptop touchpad, in screen view too.'),
         ],
       },
       {
@@ -368,7 +370,7 @@ export const projects: Project[] = [
           'The coding was AI-assisted. The design, the user experience and every product decision are mine.'
         ),
       },
-      { t: 'cta', title: b('Pruébala', 'Try it'), text: b('Gratis y de código abierto (MIT). Descarga el .exe y escanea el QR.', 'Free and open source (MIT). Download the .exe and scan the QR code.') },
+      { t: 'cta', title: b('Pruébala', 'Try it'), text: b('Gratis y de código abierto (MIT). Instálala en el PC y escanea el QR.', 'Free and open source (MIT). Install it on your PC and scan the QR code.') },
     ],
   },
 

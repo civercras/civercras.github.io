@@ -36,7 +36,7 @@ export function Gadgets({ open }: { open: Open }) {
       <div className="gadget gadget--now">
         <h3>{tx(ui.now)}</h3>
         <div className="now__item"><img src="img/bubblepad-icon.png" alt="" /><div>{es ? <><b>Bubblepad v0.5</b>: panel de conexiones nuevo y su propia web. </> : <><b>Bubblepad v0.5</b>: a new connections panel and its own website. </>}<button className="now__link" onClick={() => open({ kind: 'project', id: 'bubblepad' })}>{es ? 'Ver proyecto' : 'See project'}</button></div></div>
-        <div className="now__item"><img src="img/mandopc-icon.png" alt="" /><div>{es ? <><b>Couchpad v1.4</b>: doble toque y arrastrar, como un touchpad. </> : <><b>Couchpad v1.4</b>: double tap and drag, like a touchpad. </>}<button className="now__link" onClick={() => open({ kind: 'project', id: 'couchpad' })}>{es ? 'Ver proyecto' : 'See project'}</button></div></div>
+        <div className="now__item"><img src="img/mandopc-icon.png" alt="" /><div>{es ? <><b>Couchpad v1.5</b>: varios PCs con un solo móvil. </> : <><b>Couchpad v1.5</b>: several PCs from one phone. </>}<button className="now__link" onClick={() => open({ kind: 'project', id: 'couchpad' })}>{es ? 'Ver proyecto' : 'See project'}</button></div></div>
       </div>
     </aside>
   );
