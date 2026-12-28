@@ -315,8 +315,8 @@ export const projects: Project[] = [
     icon: img('mandopc-icon.png'),
     accent: '#2b9be8',
     links: [
+      { label: b('Web y descarga', 'Website and download'), href: 'https://civercras.github.io/couchpad/', kind: 'web' },
       { label: b('Ver en GitHub', 'View on GitHub'), href: 'https://github.com/civercras/pc-remote-app', kind: 'github' },
-      { label: b('Descargar para Windows', 'Download for Windows'), href: 'https://github.com/civercras/pc-remote-app/releases/latest', kind: 'download' },
     ],
     blocks: [
       {
