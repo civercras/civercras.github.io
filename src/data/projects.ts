@@ -310,8 +310,8 @@ export const projects: Project[] = [
     type: b('App Windows + web móvil', 'Windows app + mobile web'),
     tools: ['Figma', 'Python', 'HTML/CSS/JS', 'GitHub Actions'],
     tags: [b('Producto real', 'Shipped product'), b('Leyes de UX', 'UX laws'), b('Microinteracciones', 'Micro-interactions')],
-    cover: img('mandopc-hero.webp'),
-    loop: media('mandopc-showcase.mp4'),
+    cover: img('couchpad-cover.webp'),
+    loop: media('couchpad-cover.mp4'),
     icon: img('mandopc-icon.png'),
     accent: '#2b9be8',
     links: [
@@ -327,7 +327,7 @@ export const projects: Project[] = [
           'Couchpad (formerly Mando PC) comes from a simple idea: control your PC from the couch or bed without getting up: mouse, keyboard, windows, volume and power. Scan a QR code and your phone becomes a remote — over local Wi-Fi, no accounts, no external servers.'
         ),
       },
-      { t: 'video', src: media('mandopc-showcase.mp4'), poster: img('mandopc-poster.jpg'), caption: b('Demo de la app', 'App demo') },
+      { t: 'video', src: media('couchpad-promo.mp4'), poster: img('couchpad-poster.webp'), vertical: true, caption: b('Vídeo promocional (47 s, con sonido)', 'Promo video (47 s, with sound)') },
       {
         t: 'cards',
         title: b('Leyes de UX aplicadas', 'UX laws applied'),
